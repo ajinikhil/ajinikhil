@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Nikhil Aji : )
 
-<!--
-**ajinikhil/ajinikhil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science (Honours) co-op student, majoring in Big Data. I like working with messy, real-world datasets and figuring out how to make them useful.
 
-Here are some ideas to get you started:
+Currently I'm at Conestoga College on my co-op term
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I like working with
+
+- AI and machine learning: always digging into how the models work 
+- Data analysis — turning messy datasets into something that actually tells a story
+- Building software that solves real-world problems
+
+## Right now
+
+Looking for my next co-op / open to interesting projects. If you're working on something with data at scale, I'd like to hear about it.
+
+## Find me elsewhere
+
+Links are on my profile
+
+---
+
